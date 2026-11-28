@@ -280,6 +280,46 @@ footer { border-top: 1px solid rgba(234,211,164,.14); }
     url("B045A3DA-459B-4EAA-BE76-43D63EA63217.png") center/cover no-repeat;
 }
 
+
+/* THE DIVIDE — cinematic background treatment */
+.project.divide {
+  min-height: 470px;
+  border-color: rgba(218,176,103,.62);
+  box-shadow: inset 0 0 0 1px rgba(218,176,103,.10), 0 18px 55px rgba(0,0,0,.28);
+}
+.project.divide:before {
+  background:
+    linear-gradient(90deg, rgba(5,7,11,.88) 0%, rgba(5,7,11,.68) 43%, rgba(5,7,11,.12) 100%),
+    linear-gradient(0deg, rgba(5,7,11,.72), transparent 54%),
+    url("the-divide.jpg") 62% center/cover no-repeat;
+  opacity: 1;
+  transform: scale(1.015);
+  transition: transform .8s ease, filter .8s ease;
+}
+.project.divide:hover:before {
+  transform: scale(1.045);
+  filter: saturate(1.12) contrast(1.04);
+}
+.project.divide:after {
+  background: linear-gradient(90deg, rgba(5,7,11,.18), transparent 75%),
+    linear-gradient(180deg, rgba(5,7,11,.05), rgba(5,7,11,.58));
+}
+.project-section#divide-details {
+  background:
+    linear-gradient(90deg, rgba(5,7,11,.94) 0%, rgba(5,7,11,.78) 48%, rgba(5,7,11,.52) 100%),
+    linear-gradient(0deg, rgba(5,7,11,.48), transparent 55%),
+    url("the-divide.jpg") 62% center/cover no-repeat;
+  background-attachment: scroll;
+  border-top: 1px solid rgba(218,176,103,.28);
+  border-bottom: 1px solid rgba(218,176,103,.28);
+}
+@media (max-width:780px) {
+  .project.divide:before,
+  .project-section#divide-details {
+    background-position: 58% center;
+  }
+}
+
 </style>
 </head>
 <body>
