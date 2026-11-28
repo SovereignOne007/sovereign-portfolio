@@ -83,7 +83,7 @@ section{padding:100px 0;border-bottom:1px solid rgba(255,255,255,.07)}.section-h
   transform: scale(1.015);
 }
 
-/* THE DIVIDE — cinematic background treatment */
+/* THE DIVIDE — original artwork background treatment */
 .project.divide {
   min-height: 470px;
   border-color: rgba(218,176,103,.62);
@@ -91,26 +91,26 @@ section{padding:100px 0;border-bottom:1px solid rgba(255,255,255,.07)}.section-h
 }
 .project.divide:before {
   background:
-    linear-gradient(90deg, rgba(5,7,11,.88) 0%, rgba(5,7,11,.68) 43%, rgba(5,7,11,.12) 100%),
-    linear-gradient(0deg, rgba(5,7,11,.72), transparent 54%),
-    radial-gradient(ellipse at 70% 28%,rgba(211,164,95,.24),transparent 32%), radial-gradient(ellipse at 35% 65%,rgba(79,66,53,.32),transparent 48%), linear-gradient(135deg,#25232a 0%,#101216 72%);
+    linear-gradient(90deg, rgba(5,7,11,.86) 0%, rgba(5,7,11,.58) 48%, rgba(5,7,11,.12) 100%),
+    linear-gradient(0deg, rgba(5,7,11,.72), transparent 60%),
+    url("the-divide.jpg") 58% center / cover no-repeat;
   opacity: 1;
   transform: scale(1.015);
   transition: transform .8s ease, filter .8s ease;
 }
 .project.divide:hover:before {
   transform: scale(1.045);
-  filter: saturate(1.12) contrast(1.04);
+  filter: saturate(1.08) contrast(1.03);
 }
 .project.divide:after {
-  background: linear-gradient(90deg, rgba(5,7,11,.18), transparent 75%),
+  background: linear-gradient(90deg, rgba(5,7,11,.12), transparent 75%),
     linear-gradient(180deg, rgba(5,7,11,.05), rgba(5,7,11,.58));
 }
 .project-section#divide-details {
   background:
-    linear-gradient(90deg, rgba(5,7,11,.94) 0%, rgba(5,7,11,.78) 48%, rgba(5,7,11,.52) 100%),
-    linear-gradient(0deg, rgba(5,7,11,.48), transparent 55%),
-    radial-gradient(ellipse at 70% 28%,rgba(211,164,95,.24),transparent 32%), radial-gradient(ellipse at 35% 65%,rgba(79,66,53,.32),transparent 48%), linear-gradient(135deg,#25232a 0%,#101216 72%);
+    linear-gradient(90deg, rgba(5,7,11,.92) 0%, rgba(5,7,11,.72) 48%, rgba(5,7,11,.42) 100%),
+    linear-gradient(0deg, rgba(5,7,11,.42), transparent 55%),
+    url("the-divide.jpg") 58% center / cover no-repeat;
   background-attachment: scroll;
   border-top: 1px solid rgba(218,176,103,.28);
   border-bottom: 1px solid rgba(218,176,103,.28);
