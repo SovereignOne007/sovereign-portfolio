@@ -18,113 +18,37 @@ section{padding:100px 0;border-bottom:1px solid rgba(255,255,255,.07)}.section-h
 @media(max-width:780px){.wrap{width:min(100% - 34px,var(--max))}.nav{min-height:70px;align-items:flex-start;flex-direction:column;justify-content:center;gap:7px;padding:12px 0}.brand{font-size:14px}.brand small{display:none}nav{width:100%;overflow-x:auto;padding:4px 0 7px;gap:18px;font-size:9px}.hero{min-height:620px}.hero-inner{padding:85px 0}.hero:before{right:-310px}.section-head{display:block}.section-intro{margin-top:18px}.project-grid,.split,.contact-grid{grid-template-columns:1fr}.project{min-height:350px}.split{gap:28px}section{padding:76px 0}.capabilities{grid-template-columns:1fr}.writing-item{grid-template-columns:1fr;gap:9px}}
 @media(max-width:480px){.project-grid,.published,.detail-list{grid-template-columns:1fr}.project{min-height:330px;padding:24px}.hero h1{font-size:51px}.hero-note{font-size:9px}footer .wrap{display:block}footer .wrap span{display:block;margin-top:8px}}
 /* CINEMATIC IMAGE UPGRADE */
-
-.hero {
-  background:
-    linear-gradient(90deg, rgba(5,6,9,.88), rgba(5,6,9,.30)),
-    url("hero.jpg") center/cover no-repeat;
-}
-
-.project.divide:before {
-  background: linear-gradient(180deg, transparent, rgba(5,6,9,.65)),
-    radial-gradient(ellipse at 70% 28%,rgba(211,164,95,.24),transparent 32%), radial-gradient(ellipse at 35% 65%,rgba(79,66,53,.32),transparent 48%), linear-gradient(135deg,#25232a 0%,#101216 72%);
-}
-
-.project.wisdom:before {
-  background: linear-gradient(180deg, transparent, rgba(5,6,9,.65)),
-    url("wisdom.jpg") center/cover no-repeat;
-}
-
-.project.pawn:before {
-  background: linear-gradient(180deg, transparent, rgba(5,6,9,.65)),
-    url("the-pawn.jpg") center/cover no-repeat;
-}
-
-.project.messenger:before {
-  background: linear-gradient(180deg, transparent, rgba(5,6,9,.65)),
-    url("the-messenger.jpg") center/cover no-repeat;
-}
-
-.project.winter:before {
-  background: linear-gradient(180deg, transparent, rgba(5,6,9,.65)),
-    url("winters-solace.jpg") center/cover no-repeat;
-}
-
-.project-section#divide-details {
-  background: linear-gradient(90deg, rgba(5,6,9,.94), rgba(5,6,9,.65)),
-    radial-gradient(ellipse at 70% 28%,rgba(211,164,95,.24),transparent 32%), radial-gradient(ellipse at 35% 65%,rgba(79,66,53,.32),transparent 48%), linear-gradient(135deg,#25232a 0%,#101216 72%);
-}
-
-.project-section#wisdom-details {
-  background: linear-gradient(90deg, rgba(5,6,9,.94), rgba(5,6,9,.65)),
-    url("wisdom.jpg") center/cover no-repeat;
-}
-
-.project-section#pawn-details {
-  background: linear-gradient(90deg, rgba(5,6,9,.94), rgba(5,6,9,.65)),
-    url("the-pawn.jpg") center/cover no-repeat;
-}
-
-.project-section#messenger-details {
-  background: linear-gradient(90deg, rgba(5,6,9,.94), rgba(5,6,9,.65)),
-    url("the-messenger.jpg") center/cover no-repeat;
-}
-
-.project-section#winter-details {
-  background: linear-gradient(90deg, rgba(5,6,9,.94), rgba(5,6,9,.65)),
-    url("winters-solace.jpg") center/cover no-repeat;
-}
-
-.project {
-  transition: transform .5s ease;
-}
-
-.project:hover {
-  transform: scale(1.015);
-}
-
+.hero {background:linear-gradient(90deg, rgba(5,6,9,.88), rgba(5,6,9,.30)),url("hero.jpg") center/cover no-repeat;}
+.project.divide:before {background:linear-gradient(180deg, transparent, rgba(5,6,9,.65)),radial-gradient(ellipse at 70% 28%,rgba(211,164,95,.24),transparent 32%),radial-gradient(ellipse at 35% 65%,rgba(79,66,53,.32),transparent 48%),linear-gradient(135deg,#25232a 0%,#101216 72%);}
+.project.wisdom:before {background:linear-gradient(180deg, transparent, rgba(5,6,9,.65)),url("wisdom.jpg") center/cover no-repeat;}
+.project.pawn:before {background:linear-gradient(180deg, transparent, rgba(5,6,9,.65)),url("the-pawn.jpg") center/cover no-repeat;}
+.project.messenger:before {background:linear-gradient(180deg, transparent, rgba(5,6,9,.65)),url("the-messenger.jpg") center/cover no-repeat;}
+.project.winter:before {background:linear-gradient(180deg, transparent, rgba(5,6,9,.65)),url("winters-solace.jpg") center/cover no-repeat;}
+.project-section#divide-details {background:linear-gradient(90deg, rgba(5,6,9,.94), rgba(5,6,9,.65)),radial-gradient(ellipse at 70% 28%,rgba(211,164,95,.24),transparent 32%),radial-gradient(ellipse at 35% 65%,rgba(79,66,53,.32),transparent 48%),linear-gradient(135deg,#25232a 0%,#101216 72%);}
+.project-section#wisdom-details {background:linear-gradient(90deg, rgba(5,6,9,.94), rgba(5,6,9,.65)),url("wisdom.jpg") center/cover no-repeat;}
+.project-section#pawn-details {background:linear-gradient(90deg, rgba(5,6,9,.94), rgba(5,6,9,.65)),url("the-pawn.jpg") center/cover no-repeat;}
+.project-section#messenger-details {background:linear-gradient(90deg, rgba(5,6,9,.94), rgba(5,6,9,.65)),url("the-messenger.jpg") center/cover no-repeat;}
+.project-section#winter-details {background:linear-gradient(90deg, rgba(5,6,9,.94), rgba(5,6,9,.65)),url("winters-solace.jpg") center/cover no-repeat;}
+.project {transition:transform .5s ease;}.project:hover {transform:scale(1.015);}
 /* THE DIVIDE — original artwork background treatment */
-.project.divide {
-  min-height: 470px;
-  border-color: rgba(218,176,103,.62);
-  box-shadow: inset 0 0 0 1px rgba(218,176,103,.10), 0 18px 55px rgba(0,0,0,.28);
-}
-.project.divide:before {
-  background:
-    linear-gradient(90deg, rgba(5,7,11,.86) 0%, rgba(5,7,11,.58) 48%, rgba(5,7,11,.12) 100%),
-    linear-gradient(0deg, rgba(5,7,11,.72), transparent 60%),
-    url("the-divide.jpg") 58% center / cover no-repeat;
-  opacity: 1;
-  transform: scale(1.015);
-  transition: transform .8s ease, filter .8s ease;
-}
-.project.divide:hover:before {
-  transform: scale(1.045);
-  filter: saturate(1.08) contrast(1.03);
-}
-.project.divide:after {
-  background: linear-gradient(90deg, rgba(5,7,11,.12), transparent 75%),
-    linear-gradient(180deg, rgba(5,7,11,.05), rgba(5,7,11,.58));
-}
-.project-section#divide-details {
-  background:
-    linear-gradient(90deg, rgba(5,7,11,.92) 0%, rgba(5,7,11,.72) 48%, rgba(5,7,11,.42) 100%),
-    linear-gradient(0deg, rgba(5,7,11,.42), transparent 55%),
-    url("the-divide.jpg") 58% center / cover no-repeat;
-  background-attachment: scroll;
-  border-top: 1px solid rgba(218,176,103,.28);
-  border-bottom: 1px solid rgba(218,176,103,.28);
-}
-@media (max-width:780px) {
-  .project.divide:before,
-  .project-section#divide-details {
-    background-position: 58% center;
-  }
-}
-
-
+.project.divide {min-height:470px;border-color:rgba(218,176,103,.62);box-shadow:inset 0 0 0 1px rgba(218,176,103,.10),0 18px 55px rgba(0,0,0,.28);}
+.project.divide:before {background:linear-gradient(90deg, rgba(5,7,11,.86) 0%, rgba(5,7,11,.58) 48%, rgba(5,7,11,.12) 100%),linear-gradient(0deg, rgba(5,7,11,.72), transparent 60%),url("the-divide.jpg") 58% center / cover no-repeat;opacity:1;transform:scale(1.015);transition:transform .8s ease,filter .8s ease;}
+.project.divide:hover:before {transform:scale(1.045);filter:saturate(1.08) contrast(1.03);}
+.project.divide:after {background:linear-gradient(90deg, rgba(5,7,11,.12), transparent 75%),linear-gradient(180deg, rgba(5,7,11,.05), rgba(5,7,11,.58));}
+.project-section#divide-details {background:linear-gradient(90deg, rgba(5,7,11,.92) 0%, rgba(5,7,11,.72) 48%, rgba(5,7,11,.42) 100%),linear-gradient(0deg, rgba(5,7,11,.42), transparent 55%),url("the-divide.jpg") 58% center / cover no-repeat;background-attachment:scroll;border-top:1px solid rgba(218,176,103,.28);border-bottom:1px solid rgba(218,176,103,.28);}
+@media(max-width:780px){.project.divide:before,.project-section#divide-details{background-position:58% center;}}
 /* THEN THERE WAS ONE — restored original project artwork */
 .project.then-one:before{background:linear-gradient(180deg,transparent,rgba(5,6,9,.62)),url("B045A3DA-459B-4EAA-BE76-43D63EA63217.png") center 28%/cover no-repeat}
+/* THEN THERE WAS ONE — restore the cinematic artwork behind the detail section */
+.project-section#then-one-details{
+  background:
+    linear-gradient(90deg,rgba(5,6,9,.94) 0%,rgba(5,6,9,.78) 48%,rgba(5,6,9,.58) 100%),
+    linear-gradient(0deg,rgba(5,6,9,.48),transparent 58%),
+    url("B045A3DA-459B-4EAA-BE76-43D63EA63217.png") center 34%/cover no-repeat;
+  border-top:1px solid rgba(218,176,103,.28);
+  border-bottom:1px solid rgba(218,176,103,.28);
+}
+@media(max-width:780px){.project-section#then-one-details{background-position:center 30%;}}
 </style>
 </head>
 <body>
